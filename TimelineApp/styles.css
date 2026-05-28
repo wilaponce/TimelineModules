@@ -1,0 +1,35 @@
+html, body {
+  margin: 0;
+  height: 100%;
+  background: #0e1116;
+  overflow: hidden;
+  touch-action: none;
+}
+
+#app {
+  position: relative;
+  width: 100vw;
+  height: 100vh;
+}
+
+canvas {
+  display: block;
+  width: 100vw;
+  height: 100vh;
+}
+
+#overlayHost {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: 20;
+}
+
+#overlayHost .media-overlay {
+  position: absolute;
+  display: none;
+  border: 0;
+  pointer-events: auto;
+  object-fit: cover;
+  background: #000;
+}
